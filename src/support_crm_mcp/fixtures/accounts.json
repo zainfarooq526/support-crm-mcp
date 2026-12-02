@@ -1,0 +1,202 @@
+[
+ {
+  "id": "acc_001",
+  "name": "Northwind Traders",
+  "domain": "northwindtraders.example",
+  "plan": "enterprise",
+  "sla_hours": 4,
+  "seats": 150,
+  "owner": "Marcus Lee",
+  "renewal_date": "2027-07-29"
+ },
+ {
+  "id": "acc_002",
+  "name": "Bluepeak Logistics",
+  "domain": "bluepeaklogistics.example",
+  "plan": "free",
+  "sla_hours": 72,
+  "seats": 12,
+  "owner": "Priya Raman",
+  "renewal_date": "2026-12-25"
+ },
+ {
+  "id": "acc_003",
+  "name": "Harbor Labs",
+  "domain": "harborlabs.example",
+  "plan": "pro",
+  "sla_hours": 24,
+  "seats": 5,
+  "owner": "Priya Raman",
+  "renewal_date": "2027-01-22"
+ },
+ {
+  "id": "acc_004",
+  "name": "Finch & Co",
+  "domain": "finchco.example",
+  "plan": "enterprise",
+  "sla_hours": 4,
+  "seats": 150,
+  "owner": "Marcus Lee",
+  "renewal_date": "2026-12-25"
+ },
+ {
+  "id": "acc_005",
+  "name": "Redwood Health",
+  "domain": "redwoodhealth.example",
+  "plan": "pro",
+  "sla_hours": 24,
+  "seats": 400,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-03-29"
+ },
+ {
+  "id": "acc_006",
+  "name": "Solstice Energy",
+  "domain": "solsticeenergy.example",
+  "plan": "free",
+  "sla_hours": 72,
+  "seats": 12,
+  "owner": "Priya Raman",
+  "renewal_date": "2027-04-27"
+ },
+ {
+  "id": "acc_007",
+  "name": "Kite Analytics",
+  "domain": "kiteanalytics.example",
+  "plan": "enterprise",
+  "sla_hours": 4,
+  "seats": 400,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2026-12-15"
+ },
+ {
+  "id": "acc_008",
+  "name": "Marble Bank",
+  "domain": "marblebank.example",
+  "plan": "enterprise",
+  "sla_hours": 4,
+  "seats": 400,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-07-12"
+ },
+ {
+  "id": "acc_009",
+  "name": "Tandem Freight",
+  "domain": "tandemfreight.example",
+  "plan": "free",
+  "sla_hours": 72,
+  "seats": 5,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-03-15"
+ },
+ {
+  "id": "acc_010",
+  "name": "Olive Street Foods",
+  "domain": "olivestreetfoods.example",
+  "plan": "pro",
+  "sla_hours": 24,
+  "seats": 25,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-10-18"
+ },
+ {
+  "id": "acc_011",
+  "name": "Quartz Insurance",
+  "domain": "quartzinsurance.example",
+  "plan": "pro",
+  "sla_hours": 24,
+  "seats": 12,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-10-13"
+ },
+ {
+  "id": "acc_012",
+  "name": "Pinecone Bakery",
+  "domain": "pineconebakery.example",
+  "plan": "pro",
+  "sla_hours": 24,
+  "seats": 60,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-02-26"
+ },
+ {
+  "id": "acc_013",
+  "name": "Driftwood Studio",
+  "domain": "driftwoodstudio.example",
+  "plan": "pro",
+  "sla_hours": 24,
+  "seats": 60,
+  "owner": "Marcus Lee",
+  "renewal_date": "2027-10-15"
+ },
+ {
+  "id": "acc_014",
+  "name": "Lumen Schools",
+  "domain": "lumenschools.example",
+  "plan": "pro",
+  "sla_hours": 24,
+  "seats": 400,
+  "owner": "Priya Raman",
+  "renewal_date": "2027-06-28"
+ },
+ {
+  "id": "acc_015",
+  "name": "Granite Works",
+  "domain": "graniteworks.example",
+  "plan": "enterprise",
+  "sla_hours": 4,
+  "seats": 12,
+  "owner": "Marcus Lee",
+  "renewal_date": "2027-09-22"
+ },
+ {
+  "id": "acc_016",
+  "name": "Papaya Travel",
+  "domain": "papayatravel.example",
+  "plan": "pro",
+  "sla_hours": 24,
+  "seats": 60,
+  "owner": "Marcus Lee",
+  "renewal_date": "2027-04-16"
+ },
+ {
+  "id": "acc_017",
+  "name": "Ironbridge Capital",
+  "domain": "ironbridgecapital.example",
+  "plan": "free",
+  "sla_hours": 72,
+  "seats": 25,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-07-28"
+ },
+ {
+  "id": "acc_018",
+  "name": "Sable Systems",
+  "domain": "sablesystems.example",
+  "plan": "free",
+  "sla_hours": 72,
+  "seats": 400,
+  "owner": "Marcus Lee",
+  "renewal_date": "2026-12-27"
+ },
+ {
+  "id": "acc_019",
+  "name": "Cobalt Retail",
+  "domain": "cobaltretail.example",
+  "plan": "free",
+  "sla_hours": 72,
+  "seats": 5,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-07-29"
+ },
+ {
+  "id": "acc_020",
+  "name": "Meadow Farms",
+  "domain": "meadowfarms.example",
+  "plan": "free",
+  "sla_hours": 72,
+  "seats": 60,
+  "owner": "Dana Whitfield",
+  "renewal_date": "2027-07-11"
+ }
+]
